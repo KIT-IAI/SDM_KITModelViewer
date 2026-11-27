@@ -80,6 +80,8 @@ class BuildingProperties:
 
     def store(self, building):
 
+        values = building.get_properties() or {}
+
         for key, prop in self.properties.items():
 
             if not prop.change_state:
