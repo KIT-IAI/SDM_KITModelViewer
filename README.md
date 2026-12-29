@@ -48,7 +48,7 @@ In addition, various use cases for the application of the KITModelViewer with di
 
 
 ## Supported data models and file formats
-* IFC - Industry Foundation Classes
+* IFC - Industry Foundation Classes (IFC-SPF, ifcXML, IFCX)
 * gbXML - Green Building XML
 * GML - Geography Markup Language
 	* CityGML, supporting also the Application Domain Extension (ADE) mechanism (EnergyADE, ...)
@@ -76,6 +76,7 @@ Other supported formats:
 * Various 3D formats using [assimp](https://github.com/assimp/assimp) (FBX, OBJ, glTF, ...)
 * Gaussian Splatting (PLY, [SPZ](https://github.com/nianticlabs/spz)) reading point data
 * Panorama images (tif, jpg, png, ...)
+* PDF
 * Various image formats (PNG, JPG, TIFF, ...)
 
 ## Supported web services
