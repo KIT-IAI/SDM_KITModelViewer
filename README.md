@@ -77,7 +77,7 @@ Other supported formats:
 * Gaussian Splatting (PLY, [SPZ](https://github.com/nianticlabs/spz)) reading point data
 * Panorama images (tif, jpg, png, ...)
 * PDF
-* Various image formats (PNG, JPG, TIFF, ...)
+* Various image formats (tif, jpg, png, ...)
 
 ## Supported web services
 * OGC Web Services (WFS, WMS, WMTS, WCS, W3DS, SOS, WPS, ...)
