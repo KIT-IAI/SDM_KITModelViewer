@@ -51,7 +51,7 @@ In addition, various use cases for the application of the KITModelViewer with di
 * IFC - Industry Foundation Classes (IFC-SPF, ifcXML, IFCX)
 * gbXML - Green Building XML
 * GML - Geography Markup Language
-	* CityGML, supporting also the Application Domain Extension (ADE) mechanism (EnergyADE, ...)
+	* CityGML, with support for the Application Domain Extension (ADE) mechanism (EnergyADE, ...)
 	* XPlangGML
 	* INSPIRE
  	* NAS
